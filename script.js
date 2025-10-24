@@ -4,6 +4,8 @@ const choices=["ROCK","PAPER","SCISSORS"];
 const playerDisplay=document.getElementById("playerDisplay");
 const computerDisplay=document.getElementById("computerDisplay");
 const result=document.getElementById("result");
+const playerScore=document.getElementById("playerScore");
+const computerScore=document.getElementById("computerScore");
 
 let player=0;
 let computer=0;
@@ -44,5 +46,6 @@ function startGame(choicess){
         break;
 
    }
+
 
 }
